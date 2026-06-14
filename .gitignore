@@ -1,0 +1,11 @@
+# Dataset
+ml-1m/
+ml-1m.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated
+report.html
